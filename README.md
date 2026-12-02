@@ -2,7 +2,7 @@
 
 ### 지표가 무엇을 세는지부터 정의하고 검증하는 데이터 엔지니어, 평가 방식부터 의심하는 ML 엔지니어
 
-홍익대학교 컴퓨터공학과 3학년 · **Data Engineer / Machine Learning Engineer** 지향 · 2026.12부터 풀타임 근무 가능
+홍익대학교 컴퓨터공학과 3학년 · **Data Engineer / Machine Learning Engineer** 지향 · 2027.01부터 풀타임 근무 가능
 
 > I define metrics before computing them and test that every pipeline still produces the same numbers —
 > and I distrust offline scores until the evaluation matches how the model will actually be used.
